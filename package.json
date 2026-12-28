@@ -4,11 +4,20 @@
   "engines": {
     "node": "^24"
   },
+  "scripts": {
+    "build": "echo No build step needed",
+    "start": "flowise start"
+  },
   "dependencies": {
     "flowise": "3.1.4",
     "zod": "3.22.4"
   },
   "overrides": {
-    "zod": "3.22.4"
+    "zod": "3.22.4",
+    "connect-sqlite3": "0.9.16"
+  },
+  "resolutions": {
+    "zod": "3.22.4",
+    "connect-sqlite3": "0.9.16"
   }
 }
