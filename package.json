@@ -1,8 +1,11 @@
 {
   "name": "flowisebrain",
   "version": "1.0.0",
+  "engines": {
+    "node": "^24"
+  },
   "dependencies": {
-    "flowise": "^2.1.0",
+    "flowise": "3.1.4",
     "zod": "3.22.4"
   },
   "overrides": {
